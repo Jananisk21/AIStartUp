@@ -1,0 +1,4 @@
+# Optional: a very small language model that runs on the CPU with no API key.
+# llama-cpp-python may compile from source, which needs a C++ compiler.
+llama-cpp-python>=0.3
+llm-smollm2==0.1.2

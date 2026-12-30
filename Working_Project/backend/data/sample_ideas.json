@@ -1,0 +1,122 @@
+[
+ {
+  "title": "Clinic queue manager",
+  "description": "Patients at small clinics in Telangana waste hours waiting because appointments are kept on paper. We are building a mobile app that lets patients join a live queue and get a message when their turn is near. Unlike hospital software, it runs on the receptionist's phone. Clinics pay a monthly subscription."
+ },
+ {
+  "title": "Exam practice coach",
+  "description": "College students preparing for placement tests struggle to find practice that matches their level. We are building an AI tutor app that creates short daily tests from their weak topics. It has a free plan and a premium plan with mock interviews."
+ },
+ {
+  "title": "Crop price alerts",
+  "description": "Farmers in India often sell at low prices because they do not know the rates in nearby markets. Our app sends daily price alerts in local languages by voice message. Farmers pay a small commission on each sale made through the app."
+ },
+ {
+  "title": "Invoice reminder tool",
+  "description": "Freelancers lose money because clients pay late and following up is awkward. We offer a web tool that sends polite payment reminders and tracks invoices automatically. It costs a monthly subscription and connects to existing accounting software."
+ },
+ {
+  "title": "Smart water meter",
+  "description": "Apartment buildings cannot see which flats waste water because there is only one shared meter. We are building low-cost IoT sensors and a dashboard that shows usage for each flat. Builders buy the device once and pay a yearly maintenance plan."
+ },
+ {
+  "title": "Contract checker",
+  "description": "Small businesses sign contracts without understanding the risks because lawyers are expensive. Our platform uses language models to highlight unusual clauses and explain them in plain words. Customers pay per scan."
+ },
+ {
+  "title": "Used furniture marketplace",
+  "description": "Students moving between cities struggle to sell furniture quickly. We want to build a marketplace that connects students leaving a city with students arriving. We take a commission on every sale and arrange delivery with local transport partners."
+ },
+ {
+  "title": "Elder check-in service",
+  "description": "Working professionals who live abroad worry about elderly parents living alone in India. We provide weekly home visits by trained staff and a mobile app with health updates. Families pay a monthly plan."
+ },
+ {
+  "title": "Warehouse robot",
+  "description": "Small warehouses cannot afford automation because existing robots are expensive and hard to install. We are building a robot that follows workers and carries boxes, and it can be set up in one day. Warehouses rent it for a monthly fee."
+ },
+ {
+  "title": "Sign language learning app",
+  "description": "Parents of deaf children find it difficult to learn sign language because classes are rare. Our mobile app teaches daily signs with camera feedback using computer vision. It is freemium with a paid family plan."
+ },
+ {
+  "title": "Solar cleaning drones",
+  "description": "Dust reduces the output of solar farms and manual cleaning is slow and unsafe. We are building autonomous drones that clean panels at night without water. Solar operators pay per cleaning."
+ },
+ {
+  "title": "Loan readiness score",
+  "description": "Small shop owners are rejected for bank loans because they have no clear financial records. Our app reads payment history and shows a readiness score with steps to improve it. Lenders pay us a commission for each approved loan."
+ },
+ {
+  "title": "Code review helper",
+  "description": "Software teams spend hours on manual code review and still miss security problems. We offer a developer tool that checks each change with AI and explains the risk. Teams pay a subscription for each developer."
+ },
+ {
+  "title": "Tiffin subscription",
+  "description": "Hostel students in Hyderabad find it hard to get healthy food at a fair price. We cook simple meals in a cloud kitchen and deliver them twice a day. Students pay a monthly plan and can pause it in the app."
+ },
+ {
+  "title": "Pest photo diagnosis",
+  "description": "Farmers lose crops because pests are identified too late. Our app lets a farmer take a photo of a leaf and suggests the likely problem and the nearest expert. It is free for farmers and advertising partners pay for reach."
+ },
+ {
+  "title": "Recruiting for gig workers",
+  "description": "Restaurants struggle to find part-time staff on short notice. We match verified gig workers with open shifts through a mobile app. Restaurants pay a booking fee for each shift."
+ },
+ {
+  "title": "Carbon tracker for factories",
+  "description": "Manufacturers must report emissions but collect the data manually in spreadsheets. Our software reads energy bills and machine sensors and prepares the report automatically. Factories pay an annual plan."
+ },
+ {
+  "title": "Mental wellness check-in",
+  "description": "University students feel stressed but avoid asking for help. Our app offers short daily check-ins and connects them to approved counsellors when needed. Universities pay a yearly licence for all students."
+ },
+ {
+  "title": "Local travel guide",
+  "description": "Tourists in India miss local experiences because information is scattered. We are building a platform where local guides list small-group trips. Guides pay a commission on every booking."
+ },
+ {
+  "title": "Clinical trial matching",
+  "description": "Patients with rare diseases do not know which clinical trials accept them, and hospitals struggle to fill trials. We use AI to match health records with trial criteria. Drug companies pay for each enrolled patient."
+ },
+ {
+  "title": "Property repair tracker",
+  "description": "Tenants complain that repairs are delayed and property managers lose track of requests. Our web platform records each request, assigns a contractor and shows progress. Property managers pay a monthly subscription."
+ },
+ {
+  "title": "Kids coding kit",
+  "description": "Parents want children to learn technology without more screen time. We sell a hardware kit with blocks that teach coding by building toys. Each kit is a one-time purchase and new project packs are sold every quarter."
+ },
+ {
+  "title": "Grocery demand forecast",
+  "description": "Neighbourhood shops waste stock because they guess what to order. Our tool predicts demand from past sales and suggests orders through a chatbot. Shops pay a monthly fee and wholesalers pay for premium listing."
+ },
+ {
+  "title": "Blockchain certificates",
+  "description": "Employers spend days verifying degrees and fake certificates are common. We issue tamper-proof digital certificates on a blockchain for universities. Universities pay per certificate."
+ },
+ {
+  "title": "Fleet fuel saver",
+  "description": "Truck owners lose money because drivers take inefficient routes and fuel theft is hard to detect. We provide a GPS device and software that shows route and fuel alerts. Fleet owners pay a monthly subscription for each truck."
+ },
+ {
+  "title": "Virtual try-on for shops",
+  "description": "Online clothing sellers suffer from high returns because customers cannot judge the fit. Our plugin uses augmented reality to show clothes on the shopper's photo. Brands pay a usage-based fee."
+ },
+ {
+  "title": "Neighbourhood game league",
+  "description": "Players in small towns have no organised gaming events. We run online leagues for mobile games with local teams and rankings. Sponsors pay for advertising and players buy season passes."
+ },
+ {
+  "title": "Tender finder",
+  "description": "Small construction companies miss government tenders because notices are spread over many websites. Our platform collects tenders and sends matching alerts every morning. Companies pay an annual subscription."
+ },
+ {
+  "title": "An app for everyone",
+  "description": "I want to build an app that makes life better for everyone by using new technology in many useful and exciting ways every day."
+ },
+ {
+  "title": "Office lunch planner",
+  "description": "Office managers spend time collecting lunch orders on chat. We want to make a simple web tool that gathers orders and sends one list to nearby restaurants. We have not decided how to charge yet."
+ }
+]
